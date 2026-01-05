@@ -91,13 +91,13 @@ body {
   font-family: Lalezar, "Jost", sans-serif;
   font-weight: 200;
 }
-.font-color__one :hover {
+.font-color__one :hover { 
   color: #333333;
 }
 .font-color__one {
   color: rgba(255, 159, 55, 1);
 }
-.font-color__two {
+.font-color-white {
   /* color: #333333; */
   color: white;
 }
