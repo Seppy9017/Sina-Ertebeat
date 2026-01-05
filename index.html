@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Sina Ertebat | Home</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="Free HTML Templates" name="keywords" />
+    <meta content="Free HTML Templates" name="description" />
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Open+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icon Font Stylesheet -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet" />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+
+    <!-- My CSS -->
+    <link href="css/custom.css" rel="stylesheet" />
+
+    <!--  Title  Site Icon -->
+    <link rel="icon" href="img/sinaertebat.png" />
+  </head>
+
+  <body>
+    <!-- Navbar Start -->
+    <nav
+      class="navbar navbar-expand-lg bg-white navbar-light shadow-sm py-3 py-lg-0 px-3 px-lg-0"
+    >
+      <div class="logo-box">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarCollapse"
+          onclick="openSidebar()"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <a href="index.html" class="navbar-brand ms-lg-5">
+          <!-- <h1 class="display-5 m-0 font-color__sina judge--font font--bigger">
+            SINA<span class="font-color__ertebat judge--font">ERTEBAT</span>
+          </h1> -->
+          <img src="/img/site-logo.png" class="site-logo-img" alt="" />
+        </a>
+        <div class="search-box">
+          <img src="/img/search.png" class="search-icon" alt="" />
+          <input
+            type="search"
+            name="Search"
+            id="search-input"
+            placeholder="محصول، برند یا دسته مورد نظرتان را جستجو کنید"
+          />
+        </div>
+        <!-- <div class="account-box">
+          <a href="/price.html"
+            ><img src="/img/cart.png" class="cart-icon" alt=""
+          /></a>
+          <a href=""><img src="/img/account.png" class="cart-icon" alt="" /></a>
+        </div> -->
+      </div>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <div class="navbar-nav ms-auto py-0">
+          <div class="nav-menu-title">
+            <div class="dropdown">
+              <a
+                href="/main-shop.html"
+                class="main yekan-font nav-item nav-link"
+              >
+                <img src="/img/category.png" class="categ-icon" alt="" />
+                دسته‌بندی محصولات
+              </a>
+              <div class="menu">
+                <div class="menu-item yekan-font nav-item nav-link">
+                  <img
+                    src="/img/security-camera.png"
+                    class="submenu-icon"
+                    alt=""
+                  />
+                  دوربین مداربسته
+                  <div class="submenu">
+                    <div class="submenu-item yekan-font nav-item nav-link">
+                      دوربین دام
+                    </div>
+                    <div class="submenu-item yekan-font nav-item nav-link">
+                      دوربین بولت
+                    </div>
+                    <div class="submenu-item yekan-font nav-item nav-link">
+                      دوربین گردان
+                    </div>
+                    <div class="submenu-item yekan-font nav-item nav-link">
+                      دوربین برند هایک ویژن
+                    </div>
+                  </div>
+                </div>
+                <div class="menu-item yekan-font nav-item nav-link">
+                  <img
+                    src="/img/power-supply.png"
+                    class="submenu-icon"
+                    alt=""
+                  />
+                  یو پی اس
+                  <div class="submenu">
+                    <div class="submenu-item yekan-font nav-item nav-link">
+                      یو پی اس خانگی
+                    </div>
+                    <div class="submenu-item yekan-font nav-item nav-link">
+                      یو پی اس صنعتی
+                    </div>
+                    <div class="submenu-item yekan-font nav-item nav-link">
+                      باتری یو پی اس
+                    </div>
+                    <div class="submenu-item yekan-font nav-item nav-link">
+                      یو پی اس برند فاراتل
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a
+              href="index.html"
+              class="home yekan-font navbar-nav nav-item nav-link active"
+            >
+              <img src="/img/home.png" class="categ-icon" alt="" />
+              خانه
+            </a>
+            <a
+              href="about.html"
+              class="home yekan-font navbar-nav nav-item nav-link"
+            >
+              <img
+                src="/img/info.png"
+                class="categ-icon categ-icon-border"
+                alt=""
+              />
+              درباره ما
+            </a>
+            <a
+              href="service.html"
+              class="home yekan-font navbar-nav nav-item nav-link"
+            >
+              <img
+                src="/img/service.png"
+                class="categ-icon categ-icon-border"
+                alt=""
+              />
+              خدمات
+            </a>
+            <a
+              href="contact.html"
+              class="home yekan-font navbar-nav nav-item nav-link"
+            >
+              <img
+                src="/img/contact.png"
+                class="categ-icon categ-icon-border"
+                alt=""
+              />
+              تماس با ما
+            </a>
+            <label class="ui-switch">
+              <input
+                type="checkbox"
+                id="myBox"
+                class="dark-mode"
+                onchange="toggleDiv(this)"
+              />
+              <div class="slider">
+                <div class="circle"></div>
+              </div>
+            </label>
+            <!-- <button type="button" id="mybox" onchange="toggleDiv(this)">
+              Light Mode
+            </button> -->
+          </div>
+        </div>
+      </div> 
+      <script
+        defer
+        src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"
+      ></script>
+      <div id="sidebar-cover" onclick="sidebarCover()"></div>
+      <div id="mySidebar" class="sidebar">
+        <button class="close-btn" onclick="closeSidebar()">
+          <img src="img/close.png" class="navbar-close-icon" alt="" />
+        </button>
+        <a href="index.html" class="vazir-font active-side">خانه</a>
+        <a href="main-shop.html" class="vazir-font">فروشگاه</a>
+        <a href="service.html" class="vazir-font"> خدمات</a>
+        <a href="contact.html" class="vazir-font">تماس با ما</a>
+        <a href="about.html" class="vazir-font">درباره ما</a>
+        <span class="nav-contact-container">
+          <a
+            href="tel:+08134245652"
+            class="nav-item nav-link nav-contact text-white px-5 ms-lg-5 phone-text"
+            ><i class="bi bi-telephone-outbound me-2"></i>(+81) 3424 5652</a
+          >
+        </span>
+        <!-- From Uiverse.io by Galahhad -->
+        <label class="ui-switch">
+
+          <input
+            type="checkbox"
+            id="myBox"
+            class="dark-mode"
+            onchange="toggleDiv(this)"
+          />
+          <div class="slider">
+            <div class="circle"></div>
+          </div>
+        </label>
+        
+        </button>
+      </div>
+    </nav>
+
+    <!-- Navbar End -->
+
+    <!-- Carousel Start -->
+    <div class="container-fluid p-0 mb-5">
+      <div
+        id="header-carousel"
+        class="carousel slide carousel-fade"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#header-carousel"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#header-carousel"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#header-carousel"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="w-100 carousel-1"></div>
+            <div
+              class="carousel-caption d-flex flex-column align-items-center justify-content-center"
+            >
+              <div class="p-3" style="max-width: 900px">
+                <h5
+                  class="text-uppercase animated bounceInDown font-color__one vazir-font text-align-none"
+                >
+                  بهترین خدمات امنیتی
+                </h5>
+                <h1
+                  class="display-1 mb-md-4 animated zoomIn displays-font vazir-font"
+                >
+                  مشاوره، نظارت و اجرای انواع سیستم دوربین مدار بسته
+                </h1>
+                <a
+                  href=""
+                  class="btn vazir-font color--bck__one py-md-3 px-md-5 me-3 animated slideInLeft moshavere display-btn-one brd--rd font-color__one"
+                  >دریافت مشاوره</a
+                >
+                <a
+                  href="contact.html"
+                  class="btn vazir-font color--bck__one py-md-3 px-md-5 animated slideInRight display-btn-one brd--rd font-color__one"
+                  >ارتباط با ما</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="w-100 carousel-2"></div>
+            <div
+              class="carousel-caption d-flex flex-column align-items-center justify-content-center"
+            >
+              <div class="p-3" style="max-width: 900px">
+                <h5
+                  class="text-uppercase animated bounceInDown font-color__one vazir-font text-align-none"
+                >
+                  بهترین خدمات امنیتی
+                </h5>
+                <h1
+                  class="display-1 mb-md-4 animated zoomIn displays-font vazir-font"
+                >
+                  ارائه، نصب و پشتیبانی انواع UPS و استابلایزر
+                </h1>
+                <a
+                  href=""
+                  class="btn vazir-font color--bck__one py-md-3 px-md-5 me-3 animated slideInLeft moshavere display-btn-one brd--rd font-color__one"
+                  >دریافت مشاوره</a
+                >
+                <a
+                  href="/contact.html"
+                  class="btn vazir-font color--bck__one py-md-3 px-md-5 animated slideInRight display-btn-one brd--rd font-color__one"
+                  >ارتباط با ما</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="w-100 carousel-3"></div>
+            <div
+              class="carousel-caption d-flex flex-column align-items-center justify-content-center"
+            >
+              <div class="p-3" style="max-width: 900px">
+                <h5
+                  class="text-uppercase animated bounceInDown font-color__one vazir-font text-align-none"
+                >
+                  بهترین خدمات امنیتی
+                </h5>
+                <h1
+                  class="display-1 mb-md-4 animated zoomIn displays-font vazir-font"
+                >
+                  ارائه لینک های وایرلس مشاوره و اجرای سیستم های مخابراتی
+                </h1>
+                <a
+                  href=""
+                  class="btn vazir-font color--bck__one py-md-3 px-md-5 me-3 animated slideInLeft brd--rd moshavere display-btn-one font-color__one"
+                  >دریافت مشاوره</a
+                >
+                <a
+                  href="contact.html"
+                  class="btn vazir-font color--bck__one py-md-3 px-md-5 animated slideInRight brd--rd display-btn-one font-color__one"
+                  >ارتباط با ما</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#header-carousel"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#header-carousel"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+    <!-- Carousel End -->
+
+    <!-- About Start -->
+    <div class="container-fluid py-5 wow fadeInUp" data-wow-delay="0.1s">
+      <div class="container">
+        <div class="row gx-5">
+          <div class="col-lg-5 mb-5 mb-lg-0" style="min-height: 500px">
+            <div class="position-relative h-100">
+              <img
+                class="position-absolute w-100 h-100 rounded wow zoomIn"
+                data-wow-delay="0.3s"
+                src="img/about.jpg"
+                style="object-fit: cover"
+              />
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="mb-4">
+              <h5 class="text-uppercase vazir-font font-color__one">
+                درباره ما
+              </h5>
+              <h1 class="display-5 mb-0 vazir-font font-color__two">
+                ما سیستم ها و خدمات دوربین مدار بسته با کیفیت را ارائه می دهیم.
+              </h1>
+            </div>
+            <h4 class="mb-4 vazir-font font-color__one">
+              این شرکت در طول فعالیت خود توانسته به طیف وسیعی از مشتریان به خصوص
+              ادارات دولتی و سازمان های خصوصی خدمات مناسبی ارائه دهد و به لطف
+              خدا و تلاش و کوشش پرسنل خود توانسته رضایت مشتریان را به طور شایسته
+              جلب نماید.
+            </h4>
+            <p class="mb-4 vazir-font font-color__two">
+              نیازهای روز افزون کشور به الکترونیک، فناوری اطلاعات و ارتباطات و
+              همچنین توسعه همه جانبه آن در سالهای اخیر و سیاست دولت جمهوری
+              اسلامی ایران مبنی بر واگذاری کار به بخش خصوصی، ما را بر آن داشت تا
+              با استفاده از پرسنل متخصص، مجرب و امکانات فنی مناسب تحت نام شرکت
+              سینا ارتباط فعالیت خود را در امور مخابرات و الکترونیک آغاز نماییم
+              تا با این حرکت، گامی هرچند کوچک در راستای تحقق اهداف دولت جمهوری
+              اسلامی ایران برداریم.
+            </p>
+            <div class="row g-3">
+              <div
+                class="col-sm-6 wow zoomIn not-chg__bck-one"
+                data-wow-delay="0.6s"
+              >
+                <div
+                  class="brd-three color--bck__one d-flex flex-column justify-content-center text-center border-bottom border-5 border-one rounded p-3"
+                  style="height: 200px"
+                >
+                  <i class="fa fa-star fa-4x text-white mb-4"></i>
+                  <h4 class="text-white mb-0 vazir-font">15 سال تجربه</h4>
+                </div>
+              </div>
+              <div
+                class="col-sm-6 wow zoomIn not-chg__bck-two"
+                data-wow-delay="0.9s"
+              >
+                <div
+                  class="brd-four color--bck__two d-flex flex-column justify-content-center text-center border-bottom border-5 border-two rounded p-3"
+                  style="height: 200px"
+                >
+                  <i class="fa fa-award fa-4x text-white mb-4"></i>
+                  <h4 class="text-white mb-0 vazir-font">افتخارات</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- About End -->
+
+    <!-- Services Start -->
+    <div class="container-fluid py-5 wow fadeInUp" data-wow-delay="0.1s">
+      <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width: 600px">
+          <h5 class="text-uppercase font-color__one vazir-font">خدمات</h5>
+          <h1 class="display-5 mb-0 font-color__two vazir-font">
+            خدمات بی‌نظیر دوربین‌های مداربسته ما
+          </h1>
+        </div>
+        <div class="row g-5">
+          <div class="col-lg-4 col-md-6 wow zoomIn" data-wow-delay="0.3s">
+            <div
+              class="brd--rd-two service-item bg-light border-bottom border-5 border-two rounded"
+            >
+              <div class="brd--rd-two position-relative p-5">
+                <i
+                  class="brd--rd-two flaticon-cctv d-block display-1 fw-normal text-secondary mb-3"
+                ></i>
+                <h5 class="mb-0 vazir-font font-color__one">دوربین مداربسته</h5>
+                <h3 class="mb-3 font-color__four vazir-font">نصب</h3>
+                <p class="cctv-ph vazir-font">
+                  نصب دوربین مداربسته نیازمند جانمایی دقیق، کابل‌کشی اصولی و
+                  تنظیم زاویه دید است تا امنیت محیط به‌طور کامل و بدون نقطه کور
+                  تأمین شود.
+                </p>
+                <a href="" class="read-more-fa vazir-font font-color__one"
+                  ><i class="bi bi-arrow-left ms-2"></i>بیشتر بدانید</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 wow zoomIn" data-wow-delay="0.6s">
+            <div
+              class="brd--rd-two service-item bg-light border-bottom border-5 border-two rounded"
+            >
+              <div class="brd--rd-two position-relative p-5">
+                <i
+                  class="brd--rd-two flaticon-surveillance d-block display-1 fw-normal text-secondary mb-3"
+                ></i>
+                <h5 class="mb-0 vazir-font font-color__one">دوربین مداربسته</h5>
+                <h3 class="mb-3 font-color__four vazir-font">کانفیگ کردن</h3>
+                <p class="cctv-ph vazir-font">
+                  کانفیگ دوربین شامل تنظیمات شبکه، تعریف کاربران، فعال‌سازی
+                  هشدارها و بهینه‌سازی کیفیت تصویر است تا عملکرد سیستم دقیق و
+                  بی‌نقص باشد.
+                </p>
+                <a href="" class="read-more-fa vazir-font font-color__one"
+                  ><i class="bi bi-arrow-left ms-2"></i>بیشتر بدانید</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 wow zoomIn" data-wow-delay="0.9s">
+            <div
+              class="brd--rd-two service-item bg-light border-bottom border-5 border-two rounded"
+            >
+              <div class="brd--rd-two position-relative p-5">
+                <i
+                  class="brd--rd-two flaticon-camera d-block display-1 fw-normal text-secondary mb-3"
+                ></i>
+                <h5 class="mb-0 vazir-font font-color__one">دوربین مداربسته</h5>
+                <h3 class="mb-3 font-color__four vazir-font">نگهداری</h3>
+                <p class="cctv-ph vazir-font">
+                  نگهداری دوره‌ای شامل بررسی اتصالات، پاک‌سازی لنز، به‌روزرسانی
+                  نرم‌افزار و اطمینان از عملکرد صحیح دستگاه‌ها برای افزایش طول
+                  عمر سیستم است.
+                </p>
+                <a href="" class="read-more-fa vazir-font font-color__one"
+                  ><i class="bi bi-arrow-left ms-2"></i>بیشتر بدانید</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 wow zoomIn" data-wow-delay="0.3s">
+            <div
+              class="brd--rd-two service-item bg-light border-bottom border-5 border-two rounded"
+            >
+              <div class="brd--rd-two position-relative p-5">
+                <i
+                  class="brd--rd-two flaticon-double d-block display-1 fw-normal text-secondary mb-3"
+                ></i>
+                <h5 class="mb-0 vazir-font font-color__one">دوربین مداربسته</h5>
+                <h3 class="mb-3 font-color__four vazir-font">تعمیر و خدمات</h3>
+                <p class="cctv-ph vazir-font">
+                  در صورت خرابی، تعمیر تخصصی دوربین، DVR یا NVR ضروری است. خدمات
+                  سریع و دقیق، عملکرد دوباره سیستم امنیتی را تضمین می‌کند.
+                </p>
+                <a href="" class="read-more-fa vazir-font font-color__one"
+                  ><i class="bi bi-arrow-left ms-2"></i>بیشتر بدانید</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 wow zoomIn" data-wow-delay="0.6s">
+            <div
+              class="brd--rd-two service-item bg-light border-bottom border-5 border-two rounded"
+            >
+              <div class="position-relative brd--rd-two p-5">
+                <i
+                  class="brd--rd-two flaticon-security-system d-block display-1 fw-normal text-secondary mb-3"
+                ></i>
+                <h5 class="mb-0 vazir-font font-color__one">دوربین مداربسته</h5>
+                <h3 class="mb-3 font-color__four vazir-font">مانیتورینگ</h3>
+                <p class="cctv-ph vazir-font">
+                  در مانیتورینگ، تصاویر دوربین‌ها به‌صورت زنده بررسی می‌شوند تا
+                  در صورت وقوع حادثه، اقدامات لازم فوری انجام شده و نظارت دائمی
+                  برقرار بماند.
+                </p>
+                <a href="" class="read-more-fa vazir-font font-color__one"
+                  ><i class="bi bi-arrow-left ms-2"></i>بیشتر بدانید</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 wow zoomIn" data-wow-delay="0.9s">
+            <div
+              class="rounded service-item brd--rd-two bg-light border-bottom border-5 border-two"
+            >
+              <div class="position-relative brd--rd-two p-5">
+                <i
+                  class="flaticon-recorder brd--rd-two d-block display-1 fw-normal text-secondary mb-3"
+                ></i>
+                <h5 class="mb-0 vazir-font font-color__one">دوربین مداربسته</h5>
+                <h3 class="mb-3 font-color__four vazir-font">اکسس کنترل</h3>
+                <p class="cctv-ph vazir-font">
+                  سیستم اکسس کنترل، با کنترل ورود و خروج افراد از طریق کارت، رمز
+                  یا اثر انگشت، امنیت دسترسی به بخش‌های حساس را افزایش می‌دهد.
+                </p>
+                <a href="" class="read-more-fa vazir-font font-color__one"
+                  ><i class="bi bi-arrow-left ms-2"></i>بیشتر بدانید</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Services End -->
+
+    <!-- footer start -->
+    <div
+      class="container-fluid color--bck__three text-light mt-5 py-5 wow fadeInUp top-brd-footer"
+      data-wow-delay="0.1s"
+    >
+      <div class="container pt-5">
+        <div class="row g-5">
+          <div class="col-lg-3 col-md-6" style="margin-top: unset">
+            <h3 class="vazir-font font-color__one mb-4">دسترسی با ما</h3>
+            <div class="d-flex flex-column justify-content-start">
+              <h6
+                class="text--justify vazir-font font-color__three mb-2"
+                href=""
+              >
+                <span class="call-arrow-span">
+                  <i class="bi bi-arrow-left font-color__one me-2"></i
+                  ><span class="footer-call-span">
+                    تلفن :
+                    <a
+                      class="text--justify vazir-font font-color__three mb-2 nav-contact call-num"
+                      href="tel:+08134245652"
+                      >34245652(081)</a
+                    >
+                  </span>
+                </span>
+              </h6>
+              <h6
+                class="text--justify vazir-font font-color__three mb-2"
+                href=""
+              >
+                <i class="bi bi-arrow-left font-color__one me-2 vazir-font"></i>
+                فکس : 34245653(081)
+              </h6>
+              <div class="address-box">
+                <span class="address-icon">
+                  <i
+                    class="bi bi-arrow-left font-color__one me-2 address-arrow"
+                  ></i>
+                </span>
+                <div class="address-content">
+                  <div class="address-label vazir-font font-color__three">
+                    آدرس :
+                  </div>
+                  <div class="address-text vazir-font font-color__three">
+                    همدان، بلوار علویان، کوچه قصابان، ساختمان سینا ارتباط، کد
+                    پستی 6518667199
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6" style="margin-top: unset">
+            <h3 class="vazir-font font-color__one mb-4">خدمات ما</h3>
+            <div
+              class="d-flex flex-column justify-content-start full-line-footer"
+            >
+              <h6 class="font-color__three text-light mb-2 vazir-font" href="#">
+                <i class="bi bi-arrow-left font-color__one me-2 mr-left-5"></i
+                >نصب و نگهداری دوربین مداربسته
+              </h6>
+              <h6 class="font-color__three text-light mb-2 vazir-font" href="#">
+                <i class="bi bi-arrow-left font-color__one me-2 mr-left-5"></i
+                >انواع یو پی اس
+              </h6>
+              <h6 class="font-color__three text-light mb-2 vazir-font" href="#">
+                <i class="bi bi-arrow-left font-color__one me-2 mr-left-5"></i
+                >انواع دوربین های مداربسته
+              </h6>
+              <h6 class="font-color__three text-light mb-2 vazir-font" href="#">
+                <i class="bi bi-arrow-left font-color__one me-2 mr-left-5"></i>
+                مانیتورینگ
+              </h6>
+              <h6 class="font-color__three text-light mb-2 vazir-font" href="#">
+                <i class="bi bi-arrow-left font-color__one me-2 mr-left-5"></i
+                >تعمیر یو پی اس و دوربین های مداربسته
+              </h6>
+            </div>
+          </div>
+          <div class="footer-contact">
+            <ul>
+              <li class="iso-pro">
+                <span></span>
+                <span></span>
+                <span></span>
+                <a href="/about.html" target="_blank">
+                  <!-- <svg
+                    viewBox="0 0 320 512"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="svg"
+                  >
+                    <path
+                      d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"
+                    ></path></svg -->
+                  <img class="svg" src="img/whatsapp.png" alt="" />
+                </a>
+                <div class="text">Whatsapp</div>
+              </li>
+              <li class="iso-pro">
+                <span></span>
+                <span></span>
+                <span></span>
+                <a href="https://t.me/SinaErtebatCompany" target="_blank">
+                  <img class="svg" src="img/telegram.png" alt="" />
+                  <!-- <svg
+                    class="svg"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 512 512"
+                  >
+                    <path
+                      d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"
+                    ></path>
+                  </svg> -->
+                </a>
+                <div class="text">Telegram</div>
+              </li>
+              <li class="iso-pro">
+                <span></span>
+                <span></span>
+                <span></span>
+                <a
+                  href="https://instagram.com/sinaertebat?igshid=mlwgfh4wrclh"
+                  target="_blank"
+                >
+                  <svg
+                    class="svg"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 448 512"
+                  >
+                    <path
+                      d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"
+                    ></path>
+                  </svg>
+                </a>
+                <div class="text">Instagram</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 color--bck__footer">
+            <img class="footer-logo" src="/img/site-logo.png" alt="" />
+          </div>
+          <!-- From Uiverse.io by MijailVillegas -->
+        </div>
+      </div>
+    </div>
+    <!-- footer end -->
+
+    <!-- Back to Top -->
+    <a
+      href="#"
+      class="btn btn-lg btn-secondary btn-lg-square rounded back-to-top color--bck__arrow brd--rd-arrow"
+    >
+      <img src="/img/arrow.png" class="bi top-arrow"
+    /></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script src="js/dark-mode.js"></script>
+
+    <script>
+      const version = new Date().getTime(); // زمان فعلی به‌صورت عددی (یکتا)
+
+      // فایل‌های CSS
+      document.querySelectorAll('link[rel="stylesheet"]').forEach((link) => {
+        const href = link.getAttribute("href").split("?")[0]; // حذف نسخه قبلی
+        link.setAttribute("href", `${href}?v=${version}`);
+      });
+
+      // فایل‌های JS
+      document.querySelectorAll("script[src]").forEach((script) => {
+        const src = script.getAttribute("src").split("?")[0];
+        const newScript = document.createElement("script");
+        newScript.src = `${src}?v=${version}`;
+        script.parentNode.replaceChild(newScript, script);
+      });
+      // ..........................
+      //
+      function openSidebar() {
+        document.getElementById("mySidebar").style.right = "0";
+        document.getElementById("sidebar-cover").style.right = "0";
+      }
+
+      function closeSidebar() {
+        document.getElementById("mySidebar").style.right = "-60vw";
+        document.getElementById("sidebar-cover").style.right = "-100vw";
+      }
+      function sidebarCover() {
+        document.getElementById("mySidebar").style.right = "-60vw";
+        document.getElementById("sidebar-cover").style.right = "-100vw";
+      }
+    </script>
+  </body>
+</html>
